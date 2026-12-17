@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142b48">
+<title>A Note from Your Secret Santa</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 14px;
+  font-family:Georgia,"Times New Roman",serif;color:#26364a;
+  background:
+    radial-gradient(circle at 12% 15%,#fff4cf 0 2px,transparent 3px),
+    radial-gradient(circle at 85% 28%,#fff 0 2px,transparent 3px),
+    radial-gradient(circle at 24% 82%,#f5dca5 0 2px,transparent 3px),
+    linear-gradient(135deg,#142b48 0%,#294d68 42%,#7b3345 100%);
+  background-size:110px 110px,145px 145px,175px 175px,auto;
+}
+.card{
+  width:min(100%,660px);position:relative;overflow:hidden;text-align:center;
+  padding:38px clamp(22px,6vw,54px) 34px;border-radius:30px;
+  border:3px solid #d8b66e;
+  background:linear-gradient(155deg,#fffaf0 0%,#fff3df 48%,#f8e7d4 100%);
+  box-shadow:0 25px 80px rgba(0,0,0,.35),inset 0 0 0 7px rgba(255,255,255,.65);
+}
+.card:before{content:"";position:absolute;inset:12px;border:1px dashed rgba(167,91,61,.35);border-radius:20px;pointer-events:none}
+.topline{height:9px;position:absolute;top:0;left:0;right:0;background:linear-gradient(90deg,#b52e43,#e8bd62,#23775a,#4d85a6,#b52e43)}
+.snow{position:absolute;color:#8bb6c5;opacity:.55;font-size:25px}
+.s1{left:22px;top:45px}.s2{right:25px;top:75px}.s3{left:28px;bottom:25px}.s4{right:28px;bottom:28px}
+.eyebrow{position:relative;color:#a64a48;font:700 11px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin-top:5px}
+.santa-wrap{position:relative;width:min(270px,72%);margin:9px auto 4px}
+.santa-wrap svg{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 12px rgba(49,43,49,.16))}
+h1{position:relative;margin:6px 0 14px;color:#183b55;font-size:clamp(36px,8vw,52px);font-weight:500;line-height:1.05}
+h1 span{color:#b73548}
+.rule{width:76px;height:3px;border-radius:4px;background:linear-gradient(90deg,#b73548,#e5b85e,#28785b);margin:0 auto 20px}
+p{position:relative;max-width:500px;margin:0 auto 14px;font-size:clamp(17px,3.7vw,19px);line-height:1.62;color:#46505b}
+p em{color:#a43c4b;font-weight:600}
+.signoff{position:relative;margin-top:20px;color:#1e7054;font-style:italic;font-size:21px}
+.foot{position:relative;margin-top:22px;color:#9b7250;font:10px Arial,sans-serif;letter-spacing:.18em}
+.confetti{position:absolute;inset:0;pointer-events:none;opacity:.6}
+@media(max-width:420px){.card{padding-top:32px}.santa-wrap{width:220px}.snow{font-size:19px}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="topline"></div>
+  <span class="snow s1">❄</span><span class="snow s2">✦</span>
+  <span class="snow s3">✧</span><span class="snow s4">❄</span>
+  <div class="eyebrow">A little Christmas note for my Secret Santa</div>
+
+  <div class="santa-wrap">
+    <svg viewBox="0 0 300 280" role="img" aria-label="Jolly Santa Claus smiling and carrying a sack of Christmas gifts">
+      <defs>
+        <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e84d55"/><stop offset="1" stop-color="#a91f3a"/></linearGradient>
+        <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f15a5d"/><stop offset="1" stop-color="#bb233b"/></linearGradient>
+        <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#398c68"/><stop offset="1" stop-color="#17563f"/></linearGradient>
+      </defs>
+      <!-- gift sack -->
+      <path d="M207 121 Q232 96 258 117 Q280 140 268 197 Q260 229 222 223 Q189 217 187 181 Q183 143 207 121Z" fill="url(#bag)" stroke="#d4a957" stroke-width="4"/>
+      <path d="M199 129 Q224 141 265 128" fill="none" stroke="#e8c777" stroke-width="5"/>
+      <g fill="#f4d27d" stroke="#fff0c9" stroke-width="1.5">
+        <rect x="216" y="151" width="31" height="28" rx="3" transform="rotate(-9 216 151)"/>
+        <path d="M230 149 C215 134 208 148 227 157 M230 149 C244 132 253 147 234 157" fill="none" stroke="#f4d27d" stroke-width="4"/>
+      </g>
+      <path d="M202 190 Q224 179 252 194" fill="none" stroke="#8fc49b" stroke-width="3"/>
+      <!-- body -->
+      <path d="M73 171 Q83 137 150 136 Q218 139 225 208 L216 252 Q151 270 82 251 L69 211Z" fill="url(#coat)" stroke="#8f2638" stroke-width="3"/>
+      <path d="M143 143 L151 250" stroke="#fff4df" stroke-width="12" stroke-linecap="round"/>
+      <g fill="#f4d27d"><circle cx="151" cy="178" r="5"/><circle cx="153" cy="204" r="5"/><circle cx="155" cy="230" r="5"/></g>
+      <path d="M78 204 Q150 221 218 202" fill="none" stroke="#fff5e8" stroke-width="12"/>
+      <rect x="133" y="197" width="39" height="23" rx="5" fill="#e8bd62" stroke="#9e7035" stroke-width="2"/>
+      <rect x="146" y="198" width="12" height="21" rx="2" fill="#fff1cb"/>
+      <!-- arms -->
+      <path d="M82 164 Q47 173 50 211 Q53 232 83 226" fill="none" stroke="#bd2d43" stroke-width="25" stroke-linecap="round"/>
+      <path d="M78 177 Q55 188 59 211" fill="none" stroke="#fff4e5" stroke-width="10" stroke-linecap="round"/>
+      <path d="M216 164 Q243 174 236 204" fill="none" stroke="#bd2d43" stroke-width="24" stroke-linecap="round"/>
+      <path d="M220 177 Q236 186 229 204" fill="none" stroke="#fff4e5" stroke-width="9" stroke-linecap="round"/>
+      <!-- face -->
+      <ellipse cx="150" cy="111" rx="65" ry="67" fill="#f2bd91" stroke="#d99a72" stroke-width="2"/>
+      <ellipse cx="91" cy="119" rx="12" ry="19" fill="#f2bd91"/>
+      <ellipse cx="209" cy="119" rx="12" ry="19" fill="#f2bd91"/>
+      <path d="M96 115 Q101 83 125 82 Q151 74 176 83 Q199 87 204 115 Q192 101 178 103 Q151 111 125 102 Q108 99 96 115Z" fill="#fff8e9"/>
+      <ellipse cx="127" cy="113" rx="5" ry="7" fill="#26374a"/><ellipse cx="174" cy="113" rx="5" ry="7" fill="#26374a"/>
+      <circle cx="129" cy="111" r="1.8" fill="white"/><circle cx="176" cy="111" r="1.8" fill="white"/>
+      <path d="M141 128 Q150 136 159 128" fill="none" stroke="#c57b60" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="150" cy="139" rx="16" ry="12" fill="#e78d7c"/>
+      <path d="M105 136 Q104 171 150 184 Q197 171 195 136 Q178 148 163 145 Q150 159 137 145 Q119 148 105 136Z" fill="#fff8ee" stroke="#e5d9c8" stroke-width="2"/>
+      <path d="M134 150 Q150 166 167 150" fill="none" stroke="#a94448" stroke-width="4" stroke-linecap="round"/>
+      <!-- hat -->
+      <path d="M91 84 Q95 32 154 24 Q202 20 217 78 Q177 64 139 72 Q112 79 91 84Z" fill="url(#hat)" stroke="#a51f38" stroke-width="3"/>
+      <path d="M90 80 Q150 59 215 79 L218 96 Q151 79 91 101Z" fill="#fff8e9" stroke="#e4d8c8" stroke-width="3"/>
+      <path d="M153 27 Q190 0 217 17 Q239 32 220 57 Q211 65 199 61 Q209 45 192 39 Q176 31 153 39Z" fill="#d93449" stroke="#a51f38" stroke-width="3"/>
+      <circle cx="219" cy="18" r="17" fill="#fff9ed" stroke="#e7d9c5" stroke-width="3"/>
+      <!-- mittens and small sparkle -->
+      <circle cx="49" cy="222" r="13" fill="#f2bd91"/><circle cx="235" cy="211" r="13" fill="#f2bd91"/>
+      <path d="M35 58 L39 69 L50 73 L39 77 L35 88 L31 77 L20 73 L31 69Z" fill="#e5b85e"/>
+      <path d="M252 75 L255 83 L263 86 L255 89 L252 97 L249 89 L241 86 L249 83Z" fill="#6fae91"/>
+    </svg>
+  </div>
+
+  <h1>Thank You, <span>Santa!</span> ♥</h1>
+  <div class="rule"></div>
+  <p>Thank you for thinking of me and adding a little magic to my Christmas.</p>
+  <p>I don’t have a wishlist. I’d love <em>anything you choose with love</em> — something simple, thoughtful, or wonderfully unexpected.</p>
+  <p>It’s not about the gift or its price; it’s the kindness behind it that will make me smile. I’ll cherish your gesture, whatever it may be.</p>
+  <div class="signoff">With a grateful heart, Merry Christmas! ✨</div>
+  <div class="foot">A LITTLE LOVE MAKES EVERY GIFT MAGICAL</div>
+</main>
+</body>
+</html>
